@@ -29,6 +29,10 @@ nav .brand img{width:34px;height:34px;border-radius:8px}
 .hero .phone{margin-block:clamp(40px,5vw,64px) -190px}
 .lead{font-size:clamp(18px,2vw,21px)}
 .tag{opacity:.8;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 22px;border-radius:16px;background:#fff;color:#12514c;font-weight:700;text-decoration:none}
+.btn svg{width:22px;height:22px;fill:currentColor;flex:none}
+.btn:focus-visible{outline-color:#fff}
 .phone{width:100%;max-width:318px;justify-self:center;border-radius:50px;padding:7px;background:#0b1413;box-shadow:0 18px 50px rgb(6 26 24/.22)}
 .phone img{border-radius:43px}
 .coral{background:var(--coral);color:#10201f}
